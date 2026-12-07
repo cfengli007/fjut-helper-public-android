@@ -1,15 +1,15 @@
 {
-  "version": "3.0.2",
-  "versionCode": 30002,
+  "version": "3.0.3",
+  "versionCode": 30003,
   "publishedAt": "2026-12-07",
-  "notes": "- 登录页第二轮对齐鸿蒙：复选框改圆形（鸿蒙 Checkbox 默认圆形）；内容整体\n  垂直居中；浏览器辅助登录改为按需露出——首屏不出现，密码登录失败一次后\n  才显示「遇到验证码？」入口，点按展开说明与按钮；移除底部「登录即代表\n  同意」说明（已并入条款正文）。",
-  "apkUrlArm64": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.2-arm64-v8a.apk",
-  "apkUrlArm64Fallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.2/fjut-helper-v3.0.2-arm64-v8a.apk",
-  "apkUrlArmeabiV7a": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.2-armeabi-v7a.apk",
-  "apkUrlArmeabiV7aFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.2/fjut-helper-v3.0.2-armeabi-v7a.apk",
-  "apkUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.2-arm64-v8a.apk",
-  "apkUrlFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.2/fjut-helper-v3.0.2-arm64-v8a.apk",
-  "sha256": "ded91c9258bf2aeab7c773ff58486d7d94933cba6a353063e1e5236cdc393955",
-  "sha256Arm64": "ded91c9258bf2aeab7c773ff58486d7d94933cba6a353063e1e5236cdc393955",
-  "sha256ArmeabiV7a": "19fcb8842b4014879c056181c7a905b130aa7d95f7c0ec43aed45b6b29e4ebec"
+  "notes": "- 重置确认弹窗按钮重排：危险按钮「重置」移到上方通栏，「取消」放到最底部\n  ——拇指常驻屏幕下方，最底行放取消键以防误触。\n- 登录页细节：《服务条款》改为主题色链接样式（与鸿蒙一致）；复选框描边微调。",
+  "apkUrlArm64": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.3-arm64-v8a.apk",
+  "apkUrlArm64Fallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.3/fjut-helper-v3.0.3-arm64-v8a.apk",
+  "apkUrlArmeabiV7a": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.3-armeabi-v7a.apk",
+  "apkUrlArmeabiV7aFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.3/fjut-helper-v3.0.3-armeabi-v7a.apk",
+  "apkUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.3-arm64-v8a.apk",
+  "apkUrlFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.3/fjut-helper-v3.0.3-arm64-v8a.apk",
+  "sha256": "0ae7cfb57dd4bac666c4620426adb1c70d7a6ba99433029e04aaf288510e8d9e",
+  "sha256Arm64": "0ae7cfb57dd4bac666c4620426adb1c70d7a6ba99433029e04aaf288510e8d9e",
+  "sha256ArmeabiV7a": "b3a802c40fc7e6ad7981b60fa8a2a207efa30cd2e00b04fb127b74ea0291ef17"
 }
