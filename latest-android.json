@@ -1,15 +1,15 @@
 {
   "version": "2.6.1",
   "versionCode": 51,
-  "publishedAt": "2026-12-04",
+  "publishedAt": "2026-12-07",
   "notes": "- 修复卡片内滑动时被误判为点击、直接跳页的问题。\n- 修复点击卡片未跳到目标页面的问题：热启动时页面切换不生效，\n  近期安排卡也会错误地停在课表页。\n- 卡片列表改为按官方推荐方式处理行点击，滑动与点击互不干扰。\n\n---\n- 设置页新增调试模式：连点 7 次版本号开启，诊断相关功能（导出诊断报告、卡片诊断）归入其中，默认隐藏；移除长按版本号的重复入口。",
   "apkUrlArm64": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.1-arm64-v8a.apk",
-  "apkUrlArm64Fallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.1/fjut-helper-v2.6.1-arm64-v8a.apk",
+  "apkUrlArm64Fallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v2.6.1/fjut-helper-v2.6.1-arm64-v8a.apk",
   "apkUrlArmeabiV7a": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.1-armeabi-v7a.apk",
-  "apkUrlArmeabiV7aFallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.1/fjut-helper-v2.6.1-armeabi-v7a.apk",
+  "apkUrlArmeabiV7aFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v2.6.1/fjut-helper-v2.6.1-armeabi-v7a.apk",
   "apkUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v2.6.1-arm64-v8a.apk",
-  "apkUrlFallback": "https://github.com/cfengli007/fjut-helper-android/releases/download/v2.6.1/fjut-helper-v2.6.1-arm64-v8a.apk",
-  "sha256": "f20b0f45d815bcfc6685da0666b11ba0288ee6c98c39c8958769dc76ef269411",
-  "sha256Arm64": "f20b0f45d815bcfc6685da0666b11ba0288ee6c98c39c8958769dc76ef269411",
-  "sha256ArmeabiV7a": "59a9255664d2b5c89cf5a2af2ec9214adb2ba35b02cc75a48bd241a314a121ec"
+  "apkUrlFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v2.6.1/fjut-helper-v2.6.1-arm64-v8a.apk",
+  "sha256": "71e7bcc97f6424b4bc2894cfdfcf991ac9ae084b66413babdc3703a2126e0a19",
+  "sha256Arm64": "71e7bcc97f6424b4bc2894cfdfcf991ac9ae084b66413babdc3703a2126e0a19",
+  "sha256ArmeabiV7a": "d3940ce18015c66b7bd7a801dd8aec20689d35e603dc1cc08b884e645de5b90c"
 }
