@@ -1,15 +1,15 @@
 {
-  "version": "3.0.4",
-  "versionCode": 30004,
-  "publishedAt": "2026-12-07",
-  "notes": "- 登录页输入框修复：主题默认的输入框填充色会在容器内画出一块更浅的矩形，\n  表现为输入框右端方角、两端白块。现在容器内强制关闭填充，造型统一由\n  圆角容器承担。",
-  "apkUrlArm64": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.4-arm64-v8a.apk",
-  "apkUrlArm64Fallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.4/fjut-helper-v3.0.4-arm64-v8a.apk",
-  "apkUrlArmeabiV7a": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.4-armeabi-v7a.apk",
-  "apkUrlArmeabiV7aFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.4/fjut-helper-v3.0.4-armeabi-v7a.apk",
-  "apkUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.4-arm64-v8a.apk",
-  "apkUrlFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.4/fjut-helper-v3.0.4-arm64-v8a.apk",
-  "sha256": "05decf675e69388d2eebe13c8fa4422e63531c6ab25a6c093f2a8f146318e21f",
-  "sha256Arm64": "05decf675e69388d2eebe13c8fa4422e63531c6ab25a6c093f2a8f146318e21f",
-  "sha256ArmeabiV7a": "c949152caf8119b5c6b6610a48849af741b9b0839c12968c59609fc06e821325"
+  "version": "3.0.5",
+  "versionCode": 30005,
+  "publishedAt": "2026-12-08",
+  "notes": "- 桌面卡片：已结束的考试不再显示。原先按自然日过滤（当天结束后仍显示到\n  24 点），现改为按考试结束时刻过滤，与 App 内口径一致（鸿蒙端 30010 同修）。",
+  "apkUrlArm64": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.5-arm64-v8a.apk",
+  "apkUrlArm64Fallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.5/fjut-helper-v3.0.5-arm64-v8a.apk",
+  "apkUrlArmeabiV7a": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.5-armeabi-v7a.apk",
+  "apkUrlArmeabiV7aFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.5/fjut-helper-v3.0.5-armeabi-v7a.apk",
+  "apkUrl": "https://pub-9af78198773a4c3ba438f3fd34a748a4.r2.dev/apk/fjut-helper-v3.0.5-arm64-v8a.apk",
+  "apkUrlFallback": "https://github.com/cfengli007/fjut-helper-public-android/releases/download/v3.0.5/fjut-helper-v3.0.5-arm64-v8a.apk",
+  "sha256": "98abb6a8cda12f9c0926ac4baacaa34eb86d540204365f11541af02f71b9b239",
+  "sha256Arm64": "98abb6a8cda12f9c0926ac4baacaa34eb86d540204365f11541af02f71b9b239",
+  "sha256ArmeabiV7a": "f250d9900dbc7a4a8b45cc03751b79eb0ce48669f28ae227bc22494301722ddf"
 }
